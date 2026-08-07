@@ -1,0 +1,35 @@
+{
+  "fixture_notice": "Synthetic portfolio fixture. This file contains no real people, institutions, publications, affiliations, or identifiers.",
+  "records": [
+    {
+      "id": "SYN-001",
+      "title": "Synthetic resilient data systems study",
+      "publication_date": "2025-03-15",
+      "doi": "10.0000/synthetic.canonical",
+      "authors": ["Example, Alex"],
+      "affiliations": [
+        "Division of Fictional Analytics, Northstar Research Institute, Example City, Exampleland"
+      ]
+    },
+    {
+      "id": "SYN-002",
+      "title": "=Synthetic formula-safety publication title",
+      "publication_date": "2024-09-30",
+      "doi": "10.0000/synthetic.alias",
+      "authors": ["Example, Alex", "Sample, Jordan"],
+      "affiliations": [
+        "Department of Demonstration Science, LHL, Example City, Exampleland"
+      ]
+    },
+    {
+      "id": "SYN-003",
+      "title": "Synthetic open methods publication",
+      "publication_date": "2023-06-01",
+      "doi": "10.0000/synthetic.nomatch",
+      "authors": ["Example, Alex"],
+      "affiliations": [
+        "Open Meadow Learning Centre, Sample Town, Fictionland"
+      ]
+    }
+  ]
+}
