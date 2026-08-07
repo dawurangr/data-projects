@@ -10,6 +10,7 @@ through validation, analysis, and reporting.
 | Project | Problem / purpose | Technologies | What was built |
 | --- | --- | --- | --- |
 | [Research Security Review Support Automation](projects/research-security-automation/) | Reduce repetitive extraction, validation, publication lookup, affiliation comparison, and review preparation while keeping decisions with human reviewers. | Python, PDF extraction, NCBI/PubMed API integration, Excel automation, unit testing | A tested workflow that extracts supported PDF fields, validates completeness, compares publication affiliations against reference names and aliases, and generates formula-safe Excel workbooks for human review. |
+| [Movie Revenue Prediction](https://github.com/dawurangr/movie-revenue-prediction) | Test whether reported movie revenue can be predicted from information reasonably available before or around theatrical release while controlling for post-release leakage. | Python, pandas, NumPy, scikit-learn, Matplotlib, pytest | A reproducible regression workflow with structured-data parsing, training-only preprocessing, chronological validation, baseline and model comparison, residual analysis, automated tests, and reproducible outputs. |
 
 ## Technical Areas
 
