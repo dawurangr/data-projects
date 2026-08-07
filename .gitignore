@@ -1,0 +1,60 @@
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python caches, environments, and test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Logs and private runtime data
+*.log
+logs/
+.runtime/
+runtime/
+
+# Real form inputs, working reference files, and generated review outputs
+**/Risk Assessment PDFs/
+**/Attestation PDFs/
+**/Risk Assessment Output/
+**/Attestation Output/
+**/PubMed Output/
+**/Potential Match Review/
+**/Named Research Organizations List.xlsx
+*.xlsx
+*.xlsm
+*.xls
+*.pdf
+
+# Sample directories are deny-by-default. Only these privacy-reviewed,
+# independently designed synthetic portfolio fixtures are allowed.
+projects/research-security-automation/sample-data/*
+!projects/research-security-automation/sample-data/synthetic-risk-assessment-portfolio-fixture.pdf
+!projects/research-security-automation/sample-data/synthetic-attestation-portfolio-fixture.pdf
+!projects/research-security-automation/sample-data/synthetic-named-research-organizations-portfolio-fixture.xlsx
+!projects/research-security-automation/sample-data/synthetic-pubmed-records-portfolio-fixture.json
+projects/research-security-automation/sample-output/*
+!projects/research-security-automation/sample-output/synthetic-risk-assessment-review.xlsx
+!projects/research-security-automation/sample-output/synthetic-attestation-review.xlsx
+!projects/research-security-automation/sample-output/synthetic-pubmed-review.xlsx
+!projects/research-security-automation/sample-output/synthetic-potential-match-review.xlsx
